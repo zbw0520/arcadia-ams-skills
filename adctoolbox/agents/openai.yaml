@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADCToolbox"
+  short_description: "Analyze ADC spectra, errors, and calibration."
+  default_prompt: "Use $adctoolbox to analyze ADC samples, extract ENOB/SNDR/SFDR, and compare the result against a baseline."

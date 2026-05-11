@@ -1,0 +1,4 @@
+interface:
+  display_name: "Arcadia AMS Workflow"
+  short_description: "Route AMS design tasks across Arcadia skills."
+  default_prompt: "Use $arcadia-ams-workflow to route this AMS task to the right downstream skill and define the minimum verification loop."
